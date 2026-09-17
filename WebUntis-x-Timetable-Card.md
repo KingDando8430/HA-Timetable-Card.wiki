@@ -1,4 +1,4 @@
-# # # WebUntis x Timetable Card
+# WebUntis x Timetable Card
 
 Timetable Card has native support for the [WebUntis Home Assistant integration](https://github.com/JonasJoKuJonas/homeassistant-WebUntis) developed by [@JonasJoKuJonas](https://github.com/JonasJoKuJonas).
 
